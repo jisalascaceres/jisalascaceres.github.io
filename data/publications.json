@@ -1,6 +1,31 @@
 {
     "2026": [
+    {
+      "title": "Empirical Evaluation of Audio Encoders and Multimodal Fusion for Active Speaker Detection",
+      "authors": "Álvaro Suárez-Quintana, José Salas-Cáceres, Modesto Castrillón-Santana, and Javier Lorenzo-Navarro",
+      "venue":"Inteligencia Artificial",
+      "type": "Journal",
+      "doi": "https://doi.org/10.4114/intartif.vol29iss78pp202-214",
+      "tags": ["open-access","Biometry"]
+    },
 
+   {
+      "title": "A comprehensive study of facial expressions in ultra-trail racing",
+      "authors": "Oliverio J. Santana, José García-Ramírez, José Salas-Cáceres, Javier Lorenzo-Navarro, Modesto Castrillón-Santana and Maria de Marsico",
+      "venue": "Scientific Reports",
+      "type": "Journal",
+      "doi": " https://doi.org/10.1038/s41598-026-67427-8",
+      "tags": ["open-access","Biometry","Expression-Recognition"]
+    },  
+
+      {
+      "title": "Evaluating the robustness of specialized and general-purpose facial expression recognition systems across varied scenarios",
+      "authors": "José Salas-Cáceres, Javier Lorenzo-Navarro, Modesto Castrillón-Santana, Patricia Picazo-Peral, and Sergio Moreno-Gil",
+      "venue": "Frontiers in Artificial Intelligence",
+      "type": "Journal",
+      "doi": " https://doi.org/10.3389/frai.2026.1800342",
+      "tags": ["open-access","Biometry","Expression-Recognition"]
+    },  
     {
       "title": "Attention-Based Multimodal Fusion for Salience-Aware Blended Emotion Recognition",
       "authors": "José Salas-Cáceres, Modesto Castrillón-Santana, Oliverio J. Santana, Daniel Hernández-Sosa, and Javier Lorenzo-Navarro",
