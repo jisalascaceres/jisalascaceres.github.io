@@ -1,5 +1,14 @@
 {
     "2026": [
+    {"title":"Pedestrian Attribute Recognition in the era of multi-modal multi-task neural networks",
+      "authors":"Antonio Greco, José Salas-Cáceres and Bruno Vento",
+      "venue":"Frontiers in Artificial Intelligence",
+      "type":"Journal",
+      "doi":"https://doi.org/10.3389/frai.2026.2003903",
+      "tags":["open-access","Biometry"]
+    },
+
+
     {
       "title": "Empirical Evaluation of Audio Encoders and Multimodal Fusion for Active Speaker Detection",
       "authors": "Álvaro Suárez-Quintana, José Salas-Cáceres, Modesto Castrillón-Santana, and Javier Lorenzo-Navarro",
